@@ -1,0 +1,698 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mohammad Safiya | Portfolio - UI/UX Designer & Frontend Developer</title>
+    <meta name="description" content="Portfolio of Mohammad Safiya. BCA Graduate (8.75 CGPA) specializing in UI/UX Design, Web Designing, Frontend Development, and AI/ML systems.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="styles.css">
+    <!-- Lucide Icons CDN -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+    <!-- Background Glows -->
+    <div class="blob blob-1"></div>
+    <div class="blob blob-2"></div>
+    <div class="blob blob-3"></div>
+
+    <!-- Navigation -->
+    <header class="header">
+        <div class="nav-container">
+            <a href="#" class="logo">
+                <span class="logo-accent">M.</span>Safiya
+            </a>
+            <button class="nav-toggle" aria-label="Toggle navigation" id="navToggle">
+                <i data-lucide="menu"></i>
+            </button>
+            <nav class="nav-menu" id="navMenu">
+                <ul>
+                    <li><a href="#about" class="nav-link">About</a></li>
+                    <li><a href="#habits" class="nav-link">Habits</a></li>
+                    <li><a href="#skills" class="nav-link">Skills</a></li>
+                    <li><a href="#projects" class="nav-link">Case Studies</a></li>
+                    <li><a href="#certificates" class="nav-link">Certifications</a></li>
+                    <li><a href="#contact" class="nav-link nav-btn">Let's Talk</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="hero" id="home">
+            <div class="hero-content">
+                <div class="status-badge" data-reveal="bottom">
+                    <span class="status-dot"></span>
+                    <span>Available for projects & open roles</span>
+                </div>
+                <h1 class="hero-title" data-reveal="bottom">
+                    Crafting <span class="gradient-text">Experiences</span>,<br>
+                    Coding <span class="gradient-text-alt">Intelligence</span>.
+                </h1>
+                <p class="hero-subtitle" data-reveal="bottom">
+                    Hi, I'm <strong>Mohammad Safiya</strong>. A BCA Graduate & UI/UX Designer bridging the gap between high-fidelity human experiences and intelligent machine systems.
+                </p>
+                <div class="hero-ctas" data-reveal="bottom">
+                    <a href="#projects" class="btn btn-primary">
+                        <span>Explore My Work</span>
+                        <i data-lucide="arrow-up-right"></i>
+                    </a>
+                    <a href="#contact" class="btn btn-secondary">
+                        <span>Get in Touch</span>
+                    </a>
+                </div>
+            </div>
+            <div class="hero-visual" data-reveal="fade">
+                <div class="visual-container">
+                    <div class="floating-badge badge-design">
+                        <i data-lucide="palette"></i>
+                        <span>UI/UX Design</span>
+                    </div>
+                    <div class="floating-badge badge-code">
+                        <i data-lucide="code-2"></i>
+                        <span>Frontend Dev</span>
+                    </div>
+                    <div class="floating-badge badge-ai">
+                        <i data-lucide="brain"></i>
+                        <span>AI & ML</span>
+                    </div>
+                    <!-- Core design display inside Hero -->
+                    <div class="hero-card-display">
+                        <div class="mini-browser">
+                            <div class="browser-header">
+                                <span class="browser-dot dot-red"></span>
+                                <span class="browser-dot dot-yellow"></span>
+                                <span class="browser-dot dot-green"></span>
+                                <div class="browser-address">safiya.design/interactive</div>
+                            </div>
+                            <div class="browser-body-preview">
+                                <div class="preview-layout">
+                                    <div class="sidebar-mock">
+                                        <div class="side-item active"></div>
+                                        <div class="side-item"></div>
+                                        <div class="side-item"></div>
+                                    </div>
+                                    <div class="main-mock">
+                                        <div class="navbar-mock"></div>
+                                        <div class="grid-mock">
+                                            <div class="grid-card-mock glow-border-purple">
+                                                <div class="card-bar"></div>
+                                                <div class="card-circle"></div>
+                                            </div>
+                                            <div class="grid-card-mock glow-border-cyan">
+                                                <div class="card-bar"></div>
+                                                <div class="card-chart">
+                                                    <div class="chart-col col-1"></div>
+                                                    <div class="chart-col col-2"></div>
+                                                    <div class="chart-col col-3"></div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About & Education Section -->
+        <section class="about" id="about">
+            <div class="section-container">
+                <div class="section-header" data-reveal="bottom">
+                    <span class="subtitle">My Background</span>
+                    <h2 class="title">Designing with Purpose, Building with Logic</h2>
+                </div>
+                <div class="about-grid">
+                    <div class="about-text" data-reveal="left">
+                        <p>
+                            I hold a <strong>Bachelor of Computer Applications (BCA)</strong> with an outstanding academic record of <strong>8.75 CGPA</strong>. This formal education provided me with a strong foundation in database management (DBMS), SQL, data analysis, and programming logic.
+                        </p>
+                        <p>
+                            Driven by a passion for human-centered technology, I self-trained in UI/UX Design, mastering usability, information hierarchy, and prototyping. Today, I combine design thinking with machine learning capability to craft interfaces that are not only beautiful but also intelligent, data-driven, and highly accessible.
+                        </p>
+                        <div class="edu-card">
+                            <div class="edu-icon"><i data-lucide="graduation-cap"></i></div>
+                            <div class="edu-details">
+                                <h3>Bachelor of Computer Applications (BCA)</h3>
+                                <p class="edu-meta">Graduated with Honors | Score: 8.75 CGPA</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="about-stats" data-reveal="right">
+                        <div class="stat-card">
+                            <div class="stat-num">8.75</div>
+                            <div class="stat-label">Academic CGPA</div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-num">4+</div>
+                            <div class="stat-label">Core Competencies</div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-num">10+</div>
+                            <div class="stat-label">Designs & Projects</div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-num">3+</div>
+                            <div class="stat-label">Professional Certs</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Habits / Personality Section -->
+        <section class="habits" id="habits">
+            <div class="section-container">
+                <div class="section-header align-center" data-reveal="bottom">
+                    <span class="subtitle">Off the Grid</span>
+                    <h2 class="title">My Creative Outlets & Habits</h2>
+                    <p class="section-desc">What fuels my curiosity, patience, and design thinking outside the coding screen.</p>
+                </div>
+                <div class="habits-grid">
+                    <!-- Writer -->
+                    <div class="habit-card" data-reveal="bottom">
+                        <div class="habit-glow purple"></div>
+                        <div class="habit-icon"><i data-lucide="pen-tool"></i></div>
+                        <h3>The Writer</h3>
+                        <p>Documenting design case studies, product wireframe decisions, and writing reflections on tech/design intersections. Writing shapes my clarity of thought.</p>
+                    </div>
+                    <!-- Artist -->
+                    <div class="habit-card" data-reveal="bottom" style="animation-delay: 0.1s;">
+                        <div class="habit-glow magenta"></div>
+                        <div class="habit-icon"><i data-lucide="brush"></i></div>
+                        <h3>The Artist</h3>
+                        <p>Expressing creativity through tactile crafts like crocheting (as seen in Loopyweaves) and illustration. Visual arts hone my color theory, spatial composition, and pixel precision.</p>
+                    </div>
+                    <!-- Gardening -->
+                    <div class="habit-card" data-reveal="bottom" style="animation-delay: 0.2s;">
+                        <div class="habit-glow green"></div>
+                        <div class="habit-icon"><i data-lucide="flower"></i></div>
+                        <h3>The Gardener</h3>
+                        <p>Nurturing plants teaches me patience, systemic scaling, and visual organic structure. Like a good product, a plant thrives when its core ecosystem is built right.</p>
+                    </div>
+                    <!-- Content Creator -->
+                    <div class="habit-card" data-reveal="bottom" style="animation-delay: 0.3s;">
+                        <div class="habit-glow cyan"></div>
+                        <div class="habit-icon"><i data-lucide="video"></i></div>
+                        <h3>Content Creator</h3>
+                        <p>Sharing UI/UX design concepts, frontend tutorials, and coding projects online. Building in public helps me give back to the tech community and refine my skills.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section class="skills" id="skills">
+            <div class="section-container">
+                <div class="section-header" data-reveal="bottom">
+                    <span class="subtitle">My Toolkit</span>
+                    <h2 class="title">Skills, Frameworks & Core Technologies</h2>
+                </div>
+                <div class="skills-layout">
+                    <div class="skills-categories" data-reveal="left">
+                        <button class="skills-tab active" data-category="all">All Tech & Skills</button>
+                        <button class="skills-tab" data-category="design">UI/UX & Web Design</button>
+                        <button class="skills-tab" data-category="frontend">Frontend Web Dev</button>
+                        <button class="skills-tab" data-category="ai-data">AI, ML & Database</button>
+                    </div>
+                    <div class="skills-grid" id="skillsGrid" data-reveal="right">
+                        <!-- Figma -->
+                        <div class="skill-item" data-type="design">
+                            <div class="skill-logo design-color"><i data-lucide="figma"></i></div>
+                            <span class="skill-name">Figma</span>
+                        </div>
+                        <!-- Sketch -->
+                        <div class="skill-item" data-type="design">
+                            <div class="skill-logo design-color"><i data-lucide="layers"></i></div>
+                            <span class="skill-name">Sketch</span>
+                        </div>
+                        <!-- Canva -->
+                        <div class="skill-item" data-type="design">
+                            <div class="skill-logo design-color"><i data-lucide="image"></i></div>
+                            <span class="skill-name">Canva</span>
+                        </div>
+                        <!-- UI/UX Designing -->
+                        <div class="skill-item" data-type="design">
+                            <div class="skill-logo design-color"><i data-lucide="layout"></i></div>
+                            <span class="skill-name">UI/UX Designing</span>
+                        </div>
+                        <!-- Web Designing -->
+                        <div class="skill-item" data-type="design">
+                            <div class="skill-logo design-color"><i data-lucide="globe"></i></div>
+                            <span class="skill-name">Web Designing</span>
+                        </div>
+                        <!-- HTML5 -->
+                        <div class="skill-item" data-type="frontend">
+                            <div class="skill-logo frontend-color"><i data-lucide="code"></i></div>
+                            <span class="skill-name">HTML5</span>
+                        </div>
+                        <!-- CSS3 -->
+                        <div class="skill-item" data-type="frontend">
+                            <div class="skill-logo frontend-color"><i data-lucide="hash"></i></div>
+                            <span class="skill-name">CSS3</span>
+                        </div>
+                        <!-- JS / Frontend -->
+                        <div class="skill-item" data-type="frontend">
+                            <div class="skill-logo frontend-color"><i data-lucide="terminal"></i></div>
+                            <span class="skill-name">Frontend Dev</span>
+                        </div>
+                        <!-- Python -->
+                        <div class="skill-item" data-type="ai-data">
+                            <div class="skill-logo ai-data-color"><i data-lucide="binary"></i></div>
+                            <span class="skill-name">Python</span>
+                        </div>
+                        <!-- AI & ML -->
+                        <div class="skill-item" data-type="ai-data">
+                            <div class="skill-logo ai-data-color"><i data-lucide="brain-circuit"></i></div>
+                            <span class="skill-name">AI & Machine Learning</span>
+                        </div>
+                        <!-- SQL -->
+                        <div class="skill-item" data-type="ai-data">
+                            <div class="skill-logo ai-data-color"><i data-lucide="database"></i></div>
+                            <span class="skill-name">SQL</span>
+                        </div>
+                        <!-- DBMS -->
+                        <div class="skill-item" data-type="ai-data">
+                            <div class="skill-logo ai-data-color"><i data-lucide="server"></i></div>
+                            <span class="skill-name">DBMS</span>
+                        </div>
+                        <!-- Tableau -->
+                        <div class="skill-item" data-type="ai-data">
+                            <div class="skill-logo ai-data-color"><i data-lucide="pie-chart"></i></div>
+                            <span class="skill-name">Tableau</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects & Case Studies Section -->
+        <section class="projects" id="projects">
+            <div class="section-container">
+                <div class="section-header align-between" data-reveal="bottom">
+                    <div>
+                        <span class="subtitle">Selected Work</span>
+                        <h2 class="title">UI/UX Case Studies & Code Projects</h2>
+                    </div>
+                    <div class="project-filters">
+                        <button class="filter-btn active" data-filter="all">All Projects</button>
+                        <button class="filter-btn" data-filter="uiux">UI/UX Design</button>
+                        <button class="filter-btn" data-filter="code">Frontend Dev</button>
+                        <button class="filter-btn" data-filter="ai">AI / ML</button>
+                    </div>
+                </div>
+
+                <div class="projects-grid">
+                    <!-- Loopyweaves Case Study -->
+                    <div class="project-card" data-category="uiux" data-reveal="bottom" id="project-loopyweaves">
+                        <div class="project-preview loopyweaves-bg">
+                            <!-- Interactive CSS Mockup representing Loopyweaves homepage -->
+                            <div class="mockup-frame browser-frame">
+                                <div class="mockup-header">
+                                    <div class="mockup-controls"><span></span><span></span><span></span></div>
+                                    <div class="mockup-addr">loopyweaves.in</div>
+                                </div>
+                                <div class="mockup-screen loopy-screen-preview">
+                                    <div class="loopy-nav">
+                                        <div class="loopy-logo">loopyweaves</div>
+                                        <div class="loopy-links"><span>knits</span><span>bags</span><span>blog</span></div>
+                                    </div>
+                                    <div class="loopy-hero">
+                                        <div class="loopy-hero-text">
+                                            <h4>Crochets<br>& knits</h4>
+                                            <span class="loopy-btn">Shop Now</span>
+                                        </div>
+                                        <div class="loopy-hero-img">
+                                            <div class="crochet-item-pic animate-float">🌸</div>
+                                        </div>
+                                    </div>
+                                    <div class="loopy-custom-banner">
+                                        <h5>Have a Custom Idea?</h5>
+                                        <span class="loopy-mini-btn">Start Custom Order</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="project-info">
+                            <span class="project-tag">UI/UX & Web Design Case Study</span>
+                            <h3>Loopyweaves: Artisanal Craft Store</h3>
+                            <p>Designing a warm, cohesive e-commerce presence for a handmade crochet startup. Highlighting custom orders, artisan stories, and textured products.</p>
+                            <button class="btn-text open-modal-btn" data-project="loopyweaves">
+                                <span>Read Case Study</span>
+                                <i data-lucide="arrow-right"></i>
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- The Cake Hub Mobile Mockup -->
+                    <div class="project-card" data-category="uiux" data-reveal="bottom" id="project-cakehub" style="animation-delay: 0.1s;">
+                        <div class="project-preview cakehub-bg">
+                            <!-- Interactive CSS Mockup representing Cake Hub mobile app -->
+                            <div class="mockup-frame phone-frame">
+                                <div class="phone-speaker"></div>
+                                <div class="phone-camera"></div>
+                                <div class="mockup-screen cake-screen-preview">
+                                    <div class="cake-header">
+                                        <span class="cake-title">THE CAKE HUB</span>
+                                        <i data-lucide="shopping-bag" class="cake-bag-icon"></i>
+                                    </div>
+                                    <div class="cake-filter-chips">
+                                        <span class="chip active">All</span>
+                                        <span class="chip">Cakes</span>
+                                        <span class="chip">Puffs</span>
+                                    </div>
+                                    <div class="cake-card-preview">
+                                        <div class="cake-img-sim">🎂</div>
+                                        <div class="cake-desc">
+                                            <h6>Chocolate Cake</h6>
+                                            <div class="cake-price">Rs. 800 <span class="cake-add-btn">+</span></div>
+                                        </div>
+                                    </div>
+                                    <div class="cake-hero-banner">
+                                        <p>Freshly baked with love</p>
+                                        <span class="cake-action-btn">Order Now</span>
+                                    </div>
+                                    <div class="cake-flow-line-sim">
+                                        <svg width="100%" height="40" style="position:absolute; top:30%; left:0;">
+                                            <path d="M10 20 Q 50 5, 90 20 T 170 20" fill="none" stroke="#e0aaff" stroke-width="2" stroke-dasharray="4 2"/>
+                                            <circle cx="90" cy="20" r="3" fill="#9d4edd"/>
+                                        </svg>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="project-info">
+                            <span class="project-tag">Mobile UI/UX & Prototyping</span>
+                            <h3>The Cake Hub: Bakery & Custom Orders</h3>
+                            <p>Mobile interface design that streamlines selecting, customizing, and ordering baked goods. Complete user flow map and prototyping linking.</p>
+                            <button class="btn-text open-modal-btn" data-project="cakehub">
+                                <span>Read Case Study</span>
+                                <i data-lucide="arrow-right"></i>
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Student Portal Desktop dashboard mockup -->
+                    <div class="project-card" data-category="uiux" data-reveal="bottom" id="project-studentportal" style="animation-delay: 0.2s;">
+                        <div class="project-preview studentportal-bg">
+                            <!-- Interactive CSS Mockup representing Student Dashboard -->
+                            <div class="mockup-frame browser-frame">
+                                <div class="mockup-header">
+                                    <div class="mockup-controls"><span></span><span></span><span></span></div>
+                                    <div class="mockup-addr">student.portal/dashboard</div>
+                                </div>
+                                <div class="mockup-screen student-screen-preview">
+                                    <div class="student-sidebar">
+                                        <div class="stu-logo">🎓</div>
+                                        <div class="stu-nav-mock"><div class="active"></div><div></div><div></div></div>
+                                    </div>
+                                    <div class="student-main">
+                                        <div class="student-top">Welcome back, Clay</div>
+                                        <div class="student-cards-row">
+                                            <div class="student-data-card">
+                                                <h6>My Courses</h6>
+                                                <div class="bar-progress"><div class="fill" style="width: 75%;"></div></div>
+                                                <span class="bar-txt">CS101 (75%)</span>
+                                            </div>
+                                            <div class="student-data-card">
+                                                <h6>GPA Summary</h6>
+                                                <span class="gpa-txt">9.7 GPA</span>
+                                                <span class="gpa-sub">Avg Score: 89.5%</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="project-info">
+                            <span class="project-tag">Desktop UI/UX Dashboard</span>
+                            <h3>Student Portal Interface Design</h3>
+                            <p>A data-rich and clutter-free dashboard designed to simplify course management, assignment timelines, and grade analysis for university students.</p>
+                            <button class="btn-text open-modal-btn" data-project="studentportal">
+                                <span>Read Case Study</span>
+                                <i data-lucide="arrow-right"></i>
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Diabetic retinopathy detection using transfer learning -->
+                    <div class="project-card" data-category="ai" data-reveal="bottom" id="project-retinopathy">
+                        <div class="project-preview retinopathy-bg">
+                            <!-- Medical diagnostic scan placeholder interactive layout -->
+                            <div class="mockup-frame clinical-frame">
+                                <div class="clinical-header">
+                                    <span>AI Diagnostix - Retinal Scanner</span>
+                                    <span class="status-live">ONLINE</span>
+                                </div>
+                                <div class="clinical-content">
+                                    <div class="retinal-scan-svg">
+                                        <!-- Animated radial lines representing ophthalmology scanner -->
+                                        <div class="scan-target"></div>
+                                        <div class="lesion-highlight-1 animate-pulse"></div>
+                                        <div class="lesion-highlight-2 animate-pulse"></div>
+                                    </div>
+                                    <div class="clinical-metrics">
+                                        <div class="metric-item">
+                                            <span class="m-label">Classification</span>
+                                            <span class="m-val critical">Mild NPDR</span>
+                                        </div>
+                                        <div class="metric-item">
+                                            <span class="m-label">AI Confidence</span>
+                                            <span class="m-val text-cyan">94.8%</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="project-info">
+                            <span class="project-tag">AI / ML & Deep Learning</span>
+                            <h3>Diabetic Retinopathy Classification</h3>
+                            <p>Combining transfer learning neural networks (VGG16/ResNet50) with an explanatory interface mockup. Helping eye clinics identify retinal lesions rapidly.</p>
+                            <button class="btn-text open-modal-btn" data-project="retinopathy">
+                                <span>View Details & UX</span>
+                                <i data-lucide="arrow-right"></i>
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Heart Disease Prediction -->
+                    <div class="project-card" data-category="ai" data-reveal="bottom" style="animation-delay: 0.1s;" id="project-heart">
+                        <div class="project-preview heart-bg">
+                            <div class="mockup-frame clinical-frame">
+                                <div class="clinical-header"><span>CardioPredict v1.0</span></div>
+                                <div class="clinical-content">
+                                    <div class="ecg-graph-sim">
+                                        <svg width="100%" height="50" style="stroke: #00f5d4; stroke-width: 1.5; fill: none;">
+                                            <path d="M 0,25 L 30,25 L 40,10 L 45,40 L 50,25 L 90,25 L 95,5 L 100,45 L 105,25 L 160,25" />
+                                        </svg>
+                                    </div>
+                                    <div class="cardio-stats">
+                                        <div class="cardio-gauge"><div class="fill" style="transform: rotate(120deg);"></div></div>
+                                        <span class="gauge-txt">Risk: 12.4%</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="project-info">
+                            <span class="project-tag">Machine Learning & Analysis</span>
+                            <h3>Heart Disease Predictor & UI</h3>
+                            <p>Predictive analysis tool using patient clinical data. Includes structured web visualization showing metrics like serum cholesterol, heart rate, and classification risk scores.</p>
+                            <button class="btn-text open-modal-btn" data-project="heart">
+                                <span>View Details & UX</span>
+                                <i data-lucide="arrow-right"></i>
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Library Management System -->
+                    <div class="project-card" data-category="code" data-reveal="bottom" style="animation-delay: 0.2s;" id="project-library">
+                        <div class="project-preview library-bg">
+                            <div class="mockup-frame browser-frame">
+                                <div class="mockup-header">
+                                    <div class="mockup-controls"><span></span><span></span><span></span></div>
+                                    <div class="mockup-addr">libmanage.org/admin</div>
+                                </div>
+                                <div class="mockup-screen lib-screen-preview">
+                                    <div class="lib-navbar">
+                                        <span>LibKeep Portal</span>
+                                    </div>
+                                    <div class="lib-grid">
+                                        <div class="lib-stat-box"><span>Books Issued</span><h4>1,248</h4></div>
+                                        <div class="lib-stat-box"><span>Overdue</span><h4>34</h4></div>
+                                    </div>
+                                    <div class="lib-table">
+                                        <div class="tr"><span>Book ID</span><span>Member</span><span>Due</span></div>
+                                        <div class="tr"><span>#B-1092</span><span>Mohammad S</span><span>22-Jul</span></div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="project-info">
+                            <span class="project-tag">Frontend & Database (DBMS)</span>
+                            <h3>Library Management System</h3>
+                            <p>A complete database application structure supporting book indexing, issues management, and reservation queues. Clean admin dashboard for quick checkout operations.</p>
+                            <button class="btn-text open-modal-btn" data-project="library">
+                                <span>View Details & UX</span>
+                                <i data-lucide="arrow-right"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Certifications Section -->
+        <section class="certificates" id="certificates">
+            <div class="section-container">
+                <div class="section-header align-center" data-reveal="bottom">
+                    <span class="subtitle">Credentials</span>
+                    <h2 class="title">Professional Certifications</h2>
+                    <p class="section-desc">Industry-recognized training confirming specialized knowledge in UI/UX methods, programming systems, and AI models.</p>
+                </div>
+                <div class="certs-list">
+                    <!-- Cert 1 -->
+                    <div class="cert-card" data-reveal="bottom">
+                        <div class="cert-badge"><i data-lucide="award"></i></div>
+                        <div class="cert-content">
+                            <h3>Google UI/UX Design Professional Certificate</h3>
+                            <p class="cert-issuer">Issued by Google • Coursera Verification</p>
+                            <p class="cert-detail">Comprehensive training covering User Research, Wireframing, High-Fidelity Prototyping, Usability Testing, and design tools (Figma, Adobe XD) across mobile/desktop layouts.</p>
+                        </div>
+                    </div>
+                    <!-- Cert 2 -->
+                    <div class="cert-card" data-reveal="bottom" style="animation-delay: 0.1s;">
+                        <div class="cert-badge"><i data-lucide="award"></i></div>
+                        <div class="cert-content">
+                            <h3>Programming for Everybody (Getting Started with Python)</h3>
+                            <p class="cert-issuer">Issued by University of Michigan • Coursera Verification</p>
+                            <p class="cert-detail">In-depth training on core programming structures, data files processing, conditional execution, and custom algorithms using Python.</p>
+                        </div>
+                    </div>
+                    <!-- Cert 3 -->
+                    <div class="cert-card" data-reveal="bottom" style="animation-delay: 0.2s;">
+                        <div class="cert-badge"><i data-lucide="award"></i></div>
+                        <div class="cert-content">
+                            <h3>DeepLearning.AI TensorFlow Developer / AI certifications</h3>
+                            <p class="cert-issuer">Issued by DeepLearning.AI • Coursera Verification</p>
+                            <p class="cert-detail">Core training in machine learning models, neural networks, transfer learning, and deep computer vision systems built with the TensorFlow framework.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section class="contact" id="contact">
+            <div class="section-container">
+                <div class="contact-card-outer">
+                    <div class="contact-grid">
+                        <div class="contact-info-panel" data-reveal="left">
+                            <span class="subtitle text-light">Let's Collaborate</span>
+                            <h2 class="contact-title text-white">Have a Project or an Open Role?</h2>
+                            <p class="contact-desc text-muted">
+                                I'm actively looking for full-time opportunities, internships, and contract design/development work in <strong>UI/UX Designing, Frontend Development, or AI/ML solutions</strong>.
+                            </p>
+                            <div class="contact-details-list">
+                                <a href="mailto:mohammadsafiya1431@gmail.com" class="contact-detail-item">
+                                    <div class="c-icon"><i data-lucide="mail"></i></div>
+                                    <div>
+                                        <span class="d-label">Email Me Directly</span>
+                                        <span class="d-val">mohammadsafiya1431@gmail.com</span>
+                                    </div>
+                                </a>
+                                <a href="https://www.linkedin.com/in/safiya-mohammad-b74309367" target="_blank" class="contact-detail-item">
+                                    <div class="c-icon"><i data-lucide="linkedin"></i></div>
+                                    <div>
+                                        <span class="d-label">LinkedIn</span>
+                                        <span class="d-val">in/safiya-mohammad-b74309367</span>
+                                    </div>
+                                </a>
+                                <a href="https://github.com/mohdSafiya02" target="_blank" class="contact-detail-item">
+                                    <div class="c-icon"><i data-lucide="github"></i></div>
+                                    <div>
+                                        <span class="d-label">GitHub Profile</span>
+                                        <span class="d-val">github.com/mohdSafiya02</span>
+                                    </div>
+                                </a>
+                            </div>
+                        </div>
+
+                        <div class="contact-form-panel" data-reveal="right">
+                            <form id="contactForm" class="contact-form">
+                                <div class="form-group">
+                                    <label for="formName">Your Name</label>
+                                    <input type="text" id="formName" name="name" required placeholder="John Doe">
+                                </div>
+                                <div class="form-group">
+                                    <label for="formEmail">Your Email</label>
+                                    <input type="email" id="formEmail" name="email" required placeholder="john@example.com">
+                                </div>
+                                <div class="form-group">
+                                    <label for="formInterest">What are you looking for?</label>
+                                    <select id="formInterest" name="interest">
+                                        <option value="project">New Web / UIUX Project</option>
+                                        <option value="role">Hiring for a Full-Time / Internship Role</option>
+                                        <option value="collab">Creative Collaboration</option>
+                                        <option value="other">Other Inquiry</option>
+                                    </select>
+                                </div>
+                                <div class="form-group">
+                                    <label for="formMessage">Message</label>
+                                    <textarea id="formMessage" name="message" rows="4" required placeholder="Tell me about your project or open position..."></textarea>
+                                </div>
+                                <button type="submit" class="btn btn-primary btn-block">
+                                    <span>Send Message</span>
+                                    <i data-lucide="send"></i>
+                                </button>
+                                <div class="form-response" id="formResponse"></div>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-left">
+                <p>&copy; 2026 Mohammad Safiya. Built with passion &amp; Deep Space Purple energy.</p>
+            </div>
+            <div class="footer-right">
+                <a href="#about">About</a>
+                <a href="#projects">Work</a>
+                <a href="#contact">Contact</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Case Study Modal -->
+    <div class="modal-overlay" id="caseStudyModal">
+        <div class="modal-container">
+            <div class="modal-header">
+                <div class="modal-title-area">
+                    <span class="modal-tag" id="modalTag">Case Study</span>
+                    <h2 class="modal-title" id="modalTitle">Project Title</h2>
+                </div>
+                <button class="modal-close" id="modalClose" aria-label="Close modal">
+                    <i data-lucide="x"></i>
+                </button>
+            </div>
+            <div class="modal-body" id="modalBody">
+                <!-- Case study details injected here by JS -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Script File -->
+    <script src="script.js"></script>
+</body>
+</html>
